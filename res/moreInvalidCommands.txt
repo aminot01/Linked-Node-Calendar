@@ -1,0 +1,27 @@
+create calendar MyCalendar
+create calendar --name TestCal
+edit calendar --name TestCal --property invalid value
+use calendar
+create event
+create event Meeting from 2025-10-30
+create event Meeting from 2025-10-30T17:00
+create event Meeting from invalid to 2025-10-30T22:00
+create event Meeting from 2025-10-30T17:00 to 2025-10-30T17::00
+create event Meeting on invalid-date
+create event Meeting on 2025-10-30 repeats XYZ for 5 times
+edit event invalid Meeting from 2025-10-30T17:00 to 2025-10-30T18:00 with value
+edit events
+edit series
+print events
+print events on
+print events from 2025-10-30
+export cal
+export cal file.txt
+show status
+show status at 2025-10-30T17:00
+copy event Meeting to 2025-11-01
+copy events on 2025-10-30
+copy events between 2025-10-30
+use calendar --name NonExistent
+edit calendar --name NonExistent --property timezone America/Chicago
+exit

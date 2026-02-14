@@ -1,0 +1,7 @@
+create calendar --name TestCal --timezone America/New_York
+use calendar --name TestCal
+create event MWR Test from 2025-01-13T10:00 to 2025-01-13T11:00 repeats MWR for 3 times
+print events from 2025-01-13T00:00 to 2025-01-30T23:59
+create event TR Test from 2025-01-14T14:00 to 2025-01-14T15:00 repeats TR for 3 times
+print events from 2025-01-13T00:00 to 2025-01-30T23:59
+exit

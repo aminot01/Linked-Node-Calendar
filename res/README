@@ -1,0 +1,13 @@
+Design Changes:
+
+Created a wrapper for the model to allow the model to hold multiple
+instances of calendars.
+
+Added timezone saved field to instances of calendars
+
+Added optional name to end of methods in model to allow targeting
+a specific calendar with the method
+
+Changed the way the export system works in controller to allow it to accept
+an object dictating the format making it easier to add different formats
+in the future

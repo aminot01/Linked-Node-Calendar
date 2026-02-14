@@ -1,0 +1,24 @@
+create calendar --name "cal1" --timezone "America/Los_Angeles"
+edit calendar --name "cal1" --property timezone "America/New_York"
+use calendar --name "cal1"
+create event "Return pants" from 2025-10-30T17:00 to 2025-10-30T22:00
+create event Gym from 2025-10-30T05:00 to 2025-10-30T7:00 repeats T,W,F,S for 16 times
+create event "Rock climbing" from 2025-10-27T17:30 to 2025-10-27T20:00 repeats M until 2025-12-29
+create event Halloween on 2025-10-31
+create event "Trash Day" on 2025-10-30 repeats R for 10 times
+create event "Study Day" on 2025-11-03 repeats U until 2025-12-31
+create event "Study Day" on 2025-11-16T08::00 to 2025-11-16T17::00
+edit event description "Rock climbing" from 2025-11-10T17:30 to 2025-11-10T20:00 with "Bouldering at North Station"
+edit events location Gym from 2025-11-04T05:00 with physical
+edit series description "Trash Day" from 2025-10-30T08:00 with "In the morning"
+print events on 2025-11-03
+print events from 2025-11-03T08:00 to 2025-11-07T05:00
+export cal myCalendar.csv
+show status on 2025-10-31T15:00
+create calendar --name "cal2" --timezone "America/Los_Angeles"
+copy event "Trash Day" on 2025-10-30T8:00 --target "cal2" to 2025-11-30T8:00
+copy events on 2025-10-30 --target cal2 to 2025-10-24
+copy events between 2025-10-27 and 2025-10-30 --target cal2 to 2025-10-24
+
+exit
+

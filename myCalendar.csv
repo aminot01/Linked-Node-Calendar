@@ -1,0 +1,31 @@
+Subject,Start Date,Start Time,End Date,End Time,All Day Event,Description,Location,Private
+Gym,11/21/2025,05:00 AM,11/21/2025,07:00 AM,False,,PHYSICAL,False
+"""Study Day""",11/23/2025,08:00 AM,11/23/2025,05:00 PM,True,,,False
+"""Trash Day""",01/01/2026,08:00 AM,01/01/2026,05:00 PM,True,"""In the morning""",,False
+"""Trash Day""",11/27/2025,08:00 AM,11/27/2025,05:00 PM,True,"""In the morning""",,False
+"""Rock climbing""",12/01/2025,05:30 PM,12/01/2025,08:00 PM,False,,,False
+"""Trash Day""",12/11/2025,08:00 AM,12/11/2025,05:00 PM,True,"""In the morning""",,False
+"""Rock climbing""",11/17/2025,05:30 PM,11/17/2025,08:00 PM,False,,,False
+"""Study Day""",11/16/2025,08:00 AM,11/16/2025,05:00 PM,True,,,False
+"""Trash Day""",12/18/2025,08:00 AM,12/18/2025,05:00 PM,True,"""In the morning""",,False
+"""Trash Day""",12/25/2025,08:00 AM,12/25/2025,05:00 PM,True,"""In the morning""",,False
+"""Trash Day""",11/13/2025,08:00 AM,11/13/2025,05:00 PM,True,"""In the morning""",,False
+"""Rock climbing""",12/15/2025,05:30 PM,12/15/2025,08:00 PM,False,,,False
+"""Study Day""",11/30/2025,08:00 AM,11/30/2025,05:00 PM,True,,,False
+"""Study Day""",12/21/2025,08:00 AM,12/21/2025,05:00 PM,True,,,False
+"""Study Day""",12/14/2025,08:00 AM,12/14/2025,05:00 PM,True,,,False
+Gym,11/15/2025,05:00 AM,11/15/2025,07:00 AM,False,,PHYSICAL,False
+"""Trash Day""",11/20/2025,08:00 AM,11/20/2025,05:00 PM,True,"""In the morning""",,False
+"""Rock climbing""",11/24/2025,05:30 PM,11/24/2025,08:00 PM,False,,,False
+"""Study Day""",12/28/2025,08:00 AM,12/28/2025,05:00 PM,True,,,False
+"""Study Day""",12/07/2025,08:00 AM,12/07/2025,05:00 PM,True,,,False
+Gym,11/25/2025,05:00 AM,11/25/2025,07:00 AM,False,,PHYSICAL,False
+Gym,11/26/2025,05:00 AM,11/26/2025,07:00 AM,False,,PHYSICAL,False
+"""Rock climbing""",12/29/2025,05:30 PM,12/29/2025,08:00 PM,False,,,False
+"""Rock climbing""",12/08/2025,05:30 PM,12/08/2025,08:00 PM,False,,,False
+Gym,11/18/2025,05:00 AM,11/18/2025,07:00 AM,False,,PHYSICAL,False
+Gym,11/14/2025,05:00 AM,11/14/2025,07:00 AM,False,,PHYSICAL,False
+"""Trash Day""",12/04/2025,08:00 AM,12/04/2025,05:00 PM,True,"""In the morning""",,False
+"""Rock climbing""",12/22/2025,05:30 PM,12/22/2025,08:00 PM,False,,,False
+Gym,11/22/2025,05:00 AM,11/22/2025,07:00 AM,False,,PHYSICAL,False
+Gym,11/19/2025,05:00 AM,11/19/2025,07:00 AM,False,,PHYSICAL,False
